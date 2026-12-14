@@ -1,0 +1,9 @@
+# 统一换行符，避免 Windows/macOS 协作时整文件冲突
+* text=auto
+
+# 二进制文件不做换行符转换
+*.xlsx binary
+*.pdf  binary
+*.joblib binary
+*.safetensors binary
+*.png  binary

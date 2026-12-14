@@ -1,0 +1,730 @@
+[
+ {
+  "file": "english",
+  "col": "索引",
+  "rule": "open",
+  "model": "single",
+  "conf": 0.637,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(打分题)1、该网站提供多元化的针对性课程",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)2、每一门课程都详细地介绍该课程的特点及学习目的",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.972,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)3、网站提供的课程具有顶尖的教学质量",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)4、网站向注册用户免费发送电子报，并定期发送学习资料",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.985,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)5、我经常可以在其他网络平台上看到该网站的广告",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.998,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)6、我觉得该网站上的一些课程信息或者视频内容非常吸引人，我愿意分享给其他人",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.998,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)7、该在线语言学习网站能在搜索引擎（如：百度）中很容易地被找到，如搜索结果的第一页",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)8、我可以在一些主流相关行业网站（如教育网站）上找到该语言学习网站的链接",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(打分题)9、我可以在该语言学习网站上通过输入课程价格范围搜索到相应的课程",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.998,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)10、该语言学习网站上的课程价格会根据购买课程的数量有较大的调整",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)11、当我再次登录该网站时， 它能显示我之前的课程访问浏览记录",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)12、当我再次登录该网站时，它会根据我感兴趣的课程类型向我推荐相关的新课程",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)13、该网站会根据我感兴趣的课程类型，向我推荐受到一致好评的相关课程或授课老师",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.998,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)14、当我填写个人信息时， 该网站会有“关于个人信息保密”的标识",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(打分题)15、该网站有严格的客户隐私保密制度并且容易在网站上找到该信息。",
+  "rule": "scale",
+  "model": "scale",
+  "conf": 0.998,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)16、在参加该在线语言学习网站的课程后，我会再继续购买该网站的课程",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.98,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(单选题)17、我会向我的亲朋好友推荐该在线语言学习网站的课程",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.978,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(单选题)18、当我需要再次参加培训时该在线语言学习网站是我的第一选择",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.717,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(单选题)19、我会主动关注该在线语言学习网站开设的课程",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.942,
+  "agree": false
+ },
+ {
+  "file": "english",
+  "col": "(单选题)20、性别",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)21、年龄",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)22、月收入水平",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)23、职业",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)24、你为什么学习外语",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)25、您有多长在线学习语言的经验？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(单选题)26、你购买过多少门课程？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.994,
+  "agree": true
+ },
+ {
+  "file": "english",
+  "col": "(多选题)27、决定购买该课程的因素？",
+  "rule": "multi_text",
+  "model": "single",
+  "conf": 0.949,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "ID",
+  "rule": "open",
+  "model": "single",
+  "conf": 0.715,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q1是否是在校大学生",
+  "rule": "unknown",
+  "model": "single",
+  "conf": 0.995,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q2性别",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.92,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q3年龄",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.896,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q4专业",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.884,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q5月生活费",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.818,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q6您每月的支出有计划吗？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.994,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q7您对理财方面的知识了解多少？",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.801,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q8您平时会关注一些理财方面的信息吗？",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.459,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q9您是否使用过理财产品？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q10_1互联网理财产品",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.924,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q10_2股票",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.727,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q10_3基金",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.551,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q10_4外汇",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.85,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q10_5黄金",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.766,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q10_6储蓄",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.522,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q10_7其他",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.504,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q11您使用过哪些投资理财产品？",
+  "rule": "single",
+  "model": "multi",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q12您心目中合理的理财状态和结构是？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q13您认为大学生是否需要专业化的理财咨询和服务？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.995,
+  "agree": true
+ },
+ {
+  "file": "student",
+  "col": "Q14您认为对大学生有必要制定投资理财规划吗？",
+  "rule": "scale",
+  "model": "open",
+  "conf": 0.626,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q15影响您进行投资理财最大的因素是？",
+  "rule": "scale",
+  "model": "single",
+  "conf": 0.992,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q16您最希望通过哪种途经了解理财知识？",
+  "rule": "single",
+  "model": "multi",
+  "conf": 0.513,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q17您对理财产品的了解程度是？",
+  "rule": "scale",
+  "model": "single",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q18您认为导致自己没有购买投资理财产品的主要因素是？",
+  "rule": "scale",
+  "model": "single",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "student",
+  "col": "Q19您未来是否愿意或者继续购买理财产品？",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "序号",
+  "rule": "ignore",
+  "model": "single",
+  "conf": 0.924,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "1 、您的年龄为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "2 、您的性别: ",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "3 、您的学历为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "4 、您的月收入或月生活费为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "5 、您所在的地区为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "6 、您的职业为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "7、您使用过下列哪些文档编辑与共享类APP:（多选题）",
+  "rule": "multi_text",
+  "model": "multi",
+  "conf": 0.998,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "8、您使用文档编辑与共享类 APP 的目的是:（多选题） ",
+  "rule": "multi_text",
+  "model": "single",
+  "conf": 0.992,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "9 、您会在单独一个文档编辑与共享类 APP 上同时使用文档编辑和文档共享这两种功能吗？：",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.942,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "10 、您每次使用文档编辑与共享类 APP 的时长为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.996,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "11、您使用文档编辑与共享类 APP 的功能的频率为:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "12 、您在文档编辑与共享类 APP 的平台使用付费功能的频率是?",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "13、请您对文档编辑与共享APP的使用效果进行打分—选项1提升编辑效率",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.993,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "13、请您对文档编辑与共享APP的使用效果进行打分—选项2提升编辑效率提升编辑质量",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.993,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "13、请您对文档编辑与共享APP的使用效果进行打分—选项3提升编辑效率扩大分享范围",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.992,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "13、请您对文档编辑与共享APP的使用效果进行打分—选项4提升编辑效率提高分享频率",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.992,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "13、请您对文档编辑与共享APP的使用效果进行打分—选项5提升编辑效率提高文本搜素效率",
+  "rule": "single",
+  "model": "open",
+  "conf": 0.993,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "14、您为以下哪种项目付费过?（多选题）",
+  "rule": "multi_text",
+  "model": "multi",
+  "conf": 0.994,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "15、您付费的顾虑在哪里:（多选题）",
+  "rule": "multi_text",
+  "model": "single",
+  "conf": 0.867,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "16、您最近一年使用过文档编辑与共享类 APP 内的付费服务的费用是多少（如会员、付费课程、专业定制服务等）（单位：元）：",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "17、您每月能够接受的专业定制服务（如WPS会员、百度云盘空间拓展等）的价格范围是（单位：元）:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项1该文档编辑与共享类 APP 的编辑界面易用且友好",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.931,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项2编辑功能丰富，满足我的需求",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项3云存储空间足够大，满足我的存储需求",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项4我可以享受精准的个性化模版或服务模式推荐",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项5该文档编辑与共享类 APP 的编辑界面易用且友好文件的上传和下载速度很快",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.984,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项6使用 APP 时，我体验到良性的社区互动",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项7我可以自主选择付费项目",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.996,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项8我使用这类 APP 是因为我希望达到提高工作效率的目的",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项9我使用这类 APP 的经历体验比我预期想象的要好",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "18、对文档编辑与共享类APP的持续使用意愿调查—选项10我会向亲朋好友推荐这类APP",
+  "rule": "single",
+  "model": "scale",
+  "conf": 0.997,
+  "agree": false
+ },
+ {
+  "file": "source",
+  "col": "19、您认为您使用过的文档编辑与共享类 APP 中的编辑与共享功能是否提供的功能是否全面:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "20、您认为您使用过的文档编辑与共享类 APP 的编辑与共享功能是否实用:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "21、您觉得文档编辑与共享类类 APP 是否能满足您的需求:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "22、您是否有使用文档编辑与共享类 APP 的需求:",
+  "rule": "single",
+  "model": "single",
+  "conf": 0.997,
+  "agree": true
+ },
+ {
+  "file": "source",
+  "col": "23、假如您打算使用一款文档编辑与共享类 APP ，您会从哪个方面进行选择:",
+  "rule": "single",
+  "model": "multi",
+  "conf": 0.609,
+  "agree": false
+ }
+]
